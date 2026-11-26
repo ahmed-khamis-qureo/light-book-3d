@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>الضوء • كتاب ثلاثي الأبعاد</title>
+<meta name="description" content="كتاب تفاعلي ثلاثي الأبعاد عن الضوء: اقلب الصفحات بصباعك وجرّب الانعكاس والانكسار وألوان الطيف.">
+<meta name="theme-color" content="#070b14">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="scene" aria-label="كتاب الضوء ثلاثي الأبعاد" role="img"></canvas>
+<div id="loading" class="loading">جاري التحميل…</div>
+<header class="hud top"><button id="snd" class="pill icon" type="button" aria-label="الصوت" aria-pressed="true">🔊</button><span class="brand">الضوء</span></header>
+<footer class="hud bottom">
+  <button id="prev" class="pill" type="button" aria-label="الصفحة السابقة" disabled>›</button>
+  <span id="pos" class="pos" aria-live="polite">الغلاف</span>
+  <button id="next" class="pill" type="button" aria-label="الصفحة التالية">‹</button>
+</footer>
+<section id="intro" class="intro">
+  <div class="glow"></div>
+  <h1>الضوء</h1>
+  <p>كتاب ثلاثي الأبعاد تقلب صفحاته بصباعك<br>وتجرّب الضوء بإيدك</p>
+  <button id="go" class="cta" type="button">افتح الكتاب</button>
+  <small>اسحب الصفحة عشان تقلب • فعّل الصوت واميل التليفون</small>
+</section>
+<noscript><p style="color:#fff;padding:2rem">الكتاب محتاج JavaScript.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>
